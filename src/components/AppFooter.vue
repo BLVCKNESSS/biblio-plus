@@ -17,14 +17,6 @@
         <p><RouterLink to="/reservations" class="app-footer__link">Mes réservations</RouterLink></p>
       </div>
     </div>
-    <p class="app-footer__credit container">
-      Illustrations des livres : photographies libres de droits issues d’<a
-        class="app-footer__link"
-        href="https://unsplash.com/license"
-        rel="noopener"
-        >Unsplash</a
-      >.
-    </p>
   </footer>
 </template>
 
@@ -43,13 +35,6 @@
 }
 .app-footer p {
   margin: 0 0 var(--space-1);
-}
-.app-footer__credit {
-  margin: 0 auto !important;
-  padding-block: var(--space-4);
-  border-top: 1px solid rgb(255 255 255 / 0.15);
-  color: #cfe6dc;
-  font-size: 0.8rem;
 }
 .app-footer__title {
   font-weight: 700;
