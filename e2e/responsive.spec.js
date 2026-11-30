@@ -11,6 +11,8 @@ const pages = [
   { name: 'accueil', path: '/' },
   { name: 'catalogue', path: '/catalogue' },
   { name: 'contact', path: '/contact' },
+  { name: 'livre', path: '/livres/3' },
+  { name: 'reservations', path: '/reservations' },
 ]
 
 for (const p of pages) {
@@ -25,6 +27,15 @@ for (const p of pages) {
       )
       expect(overflow).toBe(false)
 
+      // Défile jusqu'en bas pour charger les images « lazy » avant la capture pleine page
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.body.scrollHeight; y += window.innerHeight) {
+          window.scrollTo(0, y)
+          await new Promise((r) => setTimeout(r, 150))
+        }
+        window.scrollTo(0, 0)
+      })
+      await page.waitForLoadState('networkidle')
       await page.screenshot({ path: `captures/${p.name}-${vp.name}.png`, fullPage: true })
     })
   }
