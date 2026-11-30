@@ -5,23 +5,53 @@ const props = defineProps({ open: Boolean, title: String })
 const emit = defineEmits(['close'])
 
 const dialog = ref(null)
+let opener = null // élément qui avait le focus avant l'ouverture
 
-// À l'ouverture, la fenêtre prend le focus (pour que Échap fonctionne)
+const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])'
+
 watch(
   () => props.open,
   async (isOpen) => {
     if (isOpen) {
+      opener = document.activeElement
       await nextTick()
-      dialog.value?.focus()
+      // Le focus va au premier champ (ou à la fenêtre) pour que Échap et Tab fonctionnent
+      const first = dialog.value?.querySelector('input, select, textarea')
+      ;(first ?? dialog.value)?.focus()
+    } else {
+      // À la fermeture, le focus revient au bouton qui a ouvert la modale
+      await nextTick()
+      opener?.focus?.()
     }
   },
 )
+
+// Piège à focus : Tab et Maj+Tab restent à l'intérieur de la fenêtre
+function trap(e) {
+  const items = [...dialog.value.querySelectorAll(FOCUSABLE)]
+  if (!items.length) return
+  const first = items[0]
+  const last = items[items.length - 1]
+  if (e.shiftKey && document.activeElement === first) {
+    e.preventDefault()
+    last.focus()
+  } else if (!e.shiftKey && document.activeElement === last) {
+    e.preventDefault()
+    first.focus()
+  }
+}
 </script>
 
 <template>
   <Teleport to="body">
     <Transition name="fade">
-      <div v-if="open" class="modal" @click.self="emit('close')" @keydown.esc="emit('close')">
+      <div
+        v-if="open"
+        class="modal"
+        @click.self="emit('close')"
+        @keydown.esc="emit('close')"
+        @keydown.tab="trap"
+      >
         <div
           ref="dialog"
           class="modal__dialog"
@@ -58,16 +88,19 @@ watch(
   z-index: 100;
   display: grid;
   place-items: center;
-  background: rgba(0, 0, 0, 0.5);
+  padding: var(--space-4);
+  background: rgb(20 63 49 / 0.55);
+  backdrop-filter: blur(3px);
 }
 .modal__dialog {
-  width: 90%;
-  max-width: 28rem;
+  width: 100%;
+  max-width: 30rem;
   max-height: 90vh;
   overflow-y: auto;
-  padding: var(--space-6);
+  padding: var(--space-8) var(--space-6) var(--space-6);
   background: var(--color-surface);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
 }
 .modal__dialog:focus {
   outline: none; /* la fenêtre reçoit le focus par code, elle n'est pas interactive */

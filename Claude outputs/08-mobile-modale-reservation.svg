@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="900" viewBox="0 0 375 900"><title>Wireframe Modale de réservation — mobile</title>
+<rect id="Frame" x="0" y="0" width="375" height="900" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+<g id="Header mobile">
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+<text x="18" y="38" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#333333" text-anchor="start">Biblio+</text>
+<rect x="285" y="12" width="74" height="36" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+<text x="322" y="35" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#333333" text-anchor="middle">Menu</text>
+</g>
+<text x="18" y="110" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#333333" text-anchor="start">Titre du livre</text>
+<g id="image"><rect x="18" y="128" width="160" height="220" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="18" y1="128" x2="178" y2="348" stroke="#AAAAAA" stroke-width="1.5"/><line x1="178" y1="128" x2="18" y2="348" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="0" y="60" width="375" height="840" rx="0" fill="#000000" fill-opacity="0.45" stroke="none" stroke-width="0"/>
+<g id="BaseModal">
+<rect x="18" y="150" width="339" height="420" rx="12" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+<text x="36" y="190" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#333333" text-anchor="start">Réserver ce livre</text>
+<text x="36" y="222" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Nom</text>
+<rect x="36" y="230" width="303" height="38" rx="4" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="36" y="300" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">E-mail</text>
+<rect x="36" y="308" width="303" height="38" rx="4" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="36" y="378" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Date de retrait</text>
+<rect x="36" y="386" width="303" height="38" rx="4" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="46" y="410" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#999999" text-anchor="start">jj/mm/aaaa</text>
+<rect x="36" y="450" width="110" height="40" rx="4" fill="#555555" stroke="#444444" stroke-width="2"/>
+<text x="91" y="475" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Confirmer</text>
+<rect x="36" y="504" width="96" height="40" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="84" y="529" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#333333" text-anchor="middle">Fermer</text>
+</g>
+</svg>

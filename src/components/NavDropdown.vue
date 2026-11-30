@@ -1,15 +1,31 @@
 <script setup>
-import { ref } from 'vue'
+import { ref, watch } from 'vue'
+import { useRoute } from 'vue-router'
 
 const open = ref(false)
+const route = useRoute()
+let hoverAt = 0 // moment où le survol a ouvert le menu
 
 // Le survol ne concerne que la souris ; au toucher et au clavier, on passe par le clic
 const hoverOpen = (e) => {
-  if (e.pointerType === 'mouse') open.value = true
+  if (e.pointerType === 'mouse') {
+    open.value = true
+    hoverAt = Date.now()
+  }
 }
 const hoverClose = (e) => {
   if (e.pointerType === 'mouse') open.value = false
 }
+// Un clic juste après l'ouverture au survol ne doit pas refermer le menu aussitôt
+function toggle() {
+  if (open.value && Date.now() - hoverAt < 600) return
+  open.value = !open.value
+}
+
+watch(
+  () => route.fullPath,
+  () => (open.value = false),
+)
 </script>
 
 <template>
@@ -23,16 +39,18 @@ const hoverClose = (e) => {
       class="nav-dropdown__btn"
       type="button"
       aria-haspopup="true"
+      aria-controls="services-menu"
       :aria-expanded="open"
-      @click="open = !open"
+      @click="toggle"
     >
-      Services
+      Services <span aria-hidden="true">▾</span>
     </button>
     <Transition name="fade">
-      <ul v-if="open" class="nav-dropdown__submenu">
-        <li><RouterLink to="/catalogue">Catalogue</RouterLink></li>
-        <li><RouterLink to="/favoris">Favoris</RouterLink></li>
-        <li><RouterLink to="/contact">Contact</RouterLink></li>
+      <ul v-if="open" id="services-menu" class="nav-dropdown__submenu">
+        <li><RouterLink to="/catalogue">Rechercher un livre</RouterLink></li>
+        <li><RouterLink to="/reservations">Mes réservations</RouterLink></li>
+        <li><RouterLink to="/favoris">Mes favoris</RouterLink></li>
+        <li><RouterLink to="/contact">Nous contacter</RouterLink></li>
       </ul>
     </Transition>
   </li>
@@ -69,21 +87,22 @@ const hoverClose = (e) => {
   text-decoration: none;
 }
 
-/* Ordinateur : sous-menu flottant sous le bouton */
+/* Ordinateur : sous-menu flottant sous le bouton, aligné à droite */
 @media (min-width: 64em) {
   .nav-dropdown__submenu {
     position: absolute;
     top: 100%;
-    left: 0;
+    right: 0;
     z-index: 20;
-    min-width: 12rem;
+    min-width: 13rem;
     padding: var(--space-2);
     background: var(--color-surface);
-    border-radius: var(--radius-sm);
-    box-shadow: var(--shadow);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
   }
   .nav-dropdown__submenu a {
     padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-sm);
     color: var(--color-text);
   }
   .nav-dropdown__submenu a:hover {

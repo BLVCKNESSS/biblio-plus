@@ -2,12 +2,16 @@
 import { computed, onMounted } from 'vue'
 import { useBooks } from '@/composables/useBooks'
 import { useFavoritesStore } from '@/stores/favorites'
+import { useReservationsStore } from '@/stores/reservations'
+import { useFavoriteToggle } from '@/composables/useFavoriteToggle'
 import BookList from '@/components/BookList.vue'
 import BookListSkeleton from '@/components/BookListSkeleton.vue'
 import BaseButton from '@/components/BaseButton.vue'
 
 const { books, loading, error, load } = useBooks()
 const favorites = useFavoritesStore()
+const reservations = useReservationsStore()
+const toggleFavorite = useFavoriteToggle()
 onMounted(load)
 
 const list = computed(() => books.value.filter((b) => favorites.has(b.id)))
@@ -29,7 +33,13 @@ const list = computed(() => books.value.filter((b) => favorites.has(b.id)))
       <p>Vous n'avez encore aucun favori.</p>
       <BaseButton to="/catalogue">Parcourir le catalogue</BaseButton>
     </div>
-    <BookList v-else :books="list" :favorites="favorites.ids" @toggle-favorite="favorites.toggle" />
+    <BookList
+      v-else
+      :books="list"
+      :favorites="favorites.ids"
+      :reserved="reservations.bookIds"
+      @toggle-favorite="toggleFavorite"
+    />
   </div>
 </template>
 

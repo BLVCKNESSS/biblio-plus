@@ -2,9 +2,11 @@
 import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useFavoritesStore } from '@/stores/favorites'
+import { useReservationsStore } from '@/stores/reservations'
 import NavDropdown from '@/components/NavDropdown.vue'
 
 const favorites = useFavoritesStore()
+const reservations = useReservationsStore()
 const route = useRoute()
 const menuOpen = ref(false)
 
@@ -18,7 +20,10 @@ watch(
 <template>
   <header class="app-header" @keydown.esc="menuOpen = false">
     <div class="app-header__inner container">
-      <RouterLink to="/" class="app-header__logo">Biblio+</RouterLink>
+      <RouterLink to="/" class="app-header__logo">
+        <span class="app-header__mark" aria-hidden="true">B+</span>
+        <span>Biblio<span class="app-header__plus">+</span></span>
+      </RouterLink>
 
       <button
         class="app-header__toggle"
@@ -47,6 +52,14 @@ watch(
               </span>
             </RouterLink>
           </li>
+          <li>
+            <RouterLink to="/reservations" class="app-header__link">
+              Réservations
+              <span class="app-header__badge">
+                {{ reservations.count }}<span class="sr-only"> réservation(s)</span>
+              </span>
+            </RouterLink>
+          </li>
           <li><RouterLink to="/contact" class="app-header__link">Contact</RouterLink></li>
           <NavDropdown />
         </ul>
@@ -58,8 +71,12 @@ watch(
 <style scoped>
 /* Mobile-first : logo + bouton « Menu » sur une ligne, menu replié dessous */
 .app-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
   background: var(--color-primary);
   color: var(--color-primary-contrast);
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.15);
 }
 .app-header__inner {
   display: flex;
@@ -74,8 +91,27 @@ watch(
   text-decoration: none;
 }
 .app-header__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
   font-size: var(--fs-600);
   font-weight: 700;
+}
+.app-header__mark {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-contrast);
+  color: var(--color-primary);
+  font-family: var(--font-base);
+  font-size: var(--fs-200);
+  font-weight: 800;
+}
+.app-header__plus {
+  color: var(--color-accent);
 }
 .app-header__toggle {
   min-width: 2.75rem;

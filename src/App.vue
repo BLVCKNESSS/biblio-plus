@@ -1,6 +1,7 @@
 <script setup>
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
+import AppToasts from '@/components/AppToasts.vue'
 </script>
 
 <template>
@@ -8,4 +9,5 @@ import AppFooter from '@/components/AppFooter.vue'
   <AppHeader />
   <main id="contenu"><RouterView /></main>
   <AppFooter />
+  <AppToasts />
 </template>

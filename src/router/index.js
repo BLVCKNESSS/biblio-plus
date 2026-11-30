@@ -32,6 +32,12 @@ const router = createRouter({
       meta: { title: 'Mes favoris' },
     },
     {
+      path: '/reservations',
+      name: 'reservations',
+      component: () => import('@/views/ReservationsView.vue'),
+      meta: { title: 'Mes réservations' },
+    },
+    {
       path: '/:pathMatch(.*)*',
       name: 'not-found',
       component: () => import('@/views/NotFoundView.vue'),

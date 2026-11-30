@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="900" viewBox="0 0 375 900"><title>Wireframe Menu ouvert — mobile</title>
+<rect id="Frame" x="0" y="0" width="375" height="900" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+<g id="Header mobile">
+<rect x="0" y="0" width="375" height="60" rx="0" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+<text x="18" y="38" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#333333" text-anchor="start">Biblio+</text>
+<rect x="285" y="12" width="74" height="36" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+<text x="322" y="35" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#333333" text-anchor="middle">Menu</text>
+</g>
+<g id="Navigation dépliée">
+<rect x="0" y="60" width="375" height="260" rx="0" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+<text x="18" y="98" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start">Accueil</text>
+<line x1="18" y1="112" x2="357" y2="112" stroke="#AAAAAA" stroke-width="1.5"/>
+<text x="18" y="148" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start">Catalogue</text>
+<line x1="18" y1="162" x2="357" y2="162" stroke="#AAAAAA" stroke-width="1.5"/>
+<text x="18" y="198" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start">Favoris (0)</text>
+<line x1="18" y1="212" x2="357" y2="212" stroke="#AAAAAA" stroke-width="1.5"/>
+<text x="18" y="248" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start">Contact</text>
+<line x1="18" y1="262" x2="357" y2="262" stroke="#AAAAAA" stroke-width="1.5"/>
+<text x="18" y="298" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start">Services ▾</text>
+<line x1="18" y1="312" x2="357" y2="312" stroke="#AAAAAA" stroke-width="1.5"/>
+</g>
+<text x="18" y="360" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#333333" text-anchor="start">Mes favoris</text>
+<g id="BookCard">
+<rect x="18" y="376" width="339" height="350" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="18" y="376" width="339" height="230" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="18" y1="376" x2="357" y2="606" stroke="#AAAAAA" stroke-width="1.5"/><line x1="357" y1="376" x2="18" y2="606" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="30" y="620" width="237.29999999999998" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="30" y="640" width="152.55" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="30" y="660" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="61" y="674" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="30" y="688" width="315" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="187.5" y="708" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+</svg>

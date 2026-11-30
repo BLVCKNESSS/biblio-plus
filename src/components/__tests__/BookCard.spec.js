@@ -29,3 +29,21 @@ describe('BookCard', () => {
     expect(w.emitted('toggle-favorite')[0]).toEqual([2])
   })
 })
+
+describe('BookCard – réservation', () => {
+  it('affiche « Réservé par vous » quand le livre est réservé', () => {
+    const w = mount(BookCard, {
+      props: { book: { ...book, available: true }, reserved: true },
+      global: { stubs: { RouterLink: { template: '<a><slot /></a>' } } },
+    })
+    expect(w.text()).toContain('Réservé par vous')
+  })
+
+  it('ajoute les paramètres de taille aux images Unsplash', () => {
+    const w = mount(BookCard, {
+      props: { book: { ...book, cover: 'https://images.unsplash.com/photo-123' } },
+      global: { stubs: { RouterLink: { template: '<a><slot /></a>' } } },
+    })
+    expect(w.get('img').attributes('src')).toContain('w=400&h=600&fit=crop')
+  })
+})

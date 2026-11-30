@@ -3,16 +3,20 @@ import BookCard from './BookCard.vue'
 defineProps({
   books: { type: Array, required: true },
   favorites: { type: Array, default: () => [] }, // ids des livres favoris
+  reserved: { type: Array, default: () => [] }, // ids des livres réservés par l'usager
+  priorityCount: { type: Number, default: 0 }, // premières images chargées tout de suite
 })
 defineEmits(['toggle-favorite'])
 </script>
 
 <template>
   <ul class="book-list">
-    <li v-for="book in books" :key="book.id">
+    <li v-for="(book, i) in books" :key="book.id">
       <BookCard
         :book="book"
         :favorite="favorites.includes(book.id)"
+        :reserved="reserved.includes(book.id)"
+        :priority="i < priorityCount"
         @toggle-favorite="$emit('toggle-favorite', $event)"
       />
     </li>

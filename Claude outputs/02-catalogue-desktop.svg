@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080"><title>Wireframe Catalogue — desktop</title>
+<rect id="Frame" x="0" y="0" width="1200" height="1080" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+<g id="AppHeader">
+<rect x="0" y="0" width="1200" height="60" rx="0" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+<text x="28" y="38" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#333333" text-anchor="start">Biblio+</text>
+<text x="1090.0" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Services ▾</text>
+<text x="1012.6" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Contact</text>
+<text x="902.4000000000001" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Favoris (0)</text>
+<text x="808.6000000000001" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#333333" text-anchor="start">Catalogue</text>
+<rect x="808.6000000000001" y="43" width="73.8" height="2" rx="0" fill="#333333" stroke="none" stroke-width="0"/>
+<text x="731.2000000000002" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Accueil</text>
+</g>
+<text x="120" y="120" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#333333" text-anchor="start">Catalogue</text>
+<rect id="note" x="870" y="98" width="252" height="26" rx="4" fill="#FFF7C2" stroke="#C9A400" stroke-width="1.5"/>
+<text x="879" y="115" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#5C4B00" text-anchor="start">États : chargement / erreur / vide</text>
+<g id="Filtres">
+<rect x="120" y="140" width="960" height="90" rx="8" fill="#FFFFFF" stroke="#888888" stroke-width="2"/>
+<text x="136" y="168" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Recherche</text>
+<rect x="136" y="176" width="450" height="38" rx="4" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="146" y="200" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#999999" text-anchor="start">Titre, auteur…</text>
+<text x="602" y="168" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Catégorie</text>
+<rect x="602" y="176" width="225" height="38" rx="4" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="612" y="200" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#999999" text-anchor="start">Toutes ▾</text>
+<text x="843" y="168" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Trier par</text>
+<rect x="843" y="176" width="220" height="38" rx="4" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<text x="853" y="200" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#999999" text-anchor="start">Titre ▾</text>
+</g>
+<text x="120" y="258" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#555555" text-anchor="start">12 livres</text>
+<g id="BookList (grille 4 colonnes)">
+<g id="BookCard">
+<rect x="120" y="272" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="120" y="272" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="120" y1="272" x2="345" y2="437" stroke="#AAAAAA" stroke-width="1.5"/><line x1="345" y1="272" x2="120" y2="437" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="132" y="451" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="132" y="471" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="132" y="491" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="163" y="505" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="132" y="519" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="232.5" y="539" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+<g id="BookCard">
+<rect x="365" y="272" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="365" y="272" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="365" y1="272" x2="590" y2="437" stroke="#AAAAAA" stroke-width="1.5"/><line x1="590" y1="272" x2="365" y2="437" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="377" y="451" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="377" y="471" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="377" y="491" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="408" y="505" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="377" y="519" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="477.5" y="539" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+<g id="BookCard">
+<rect x="610" y="272" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="610" y="272" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="610" y1="272" x2="835" y2="437" stroke="#AAAAAA" stroke-width="1.5"/><line x1="835" y1="272" x2="610" y2="437" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="622" y="451" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="622" y="471" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="622" y="491" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="653" y="505" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="622" y="519" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="722.5" y="539" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+<g id="BookCard">
+<rect x="855" y="272" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="855" y="272" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="855" y1="272" x2="1080" y2="437" stroke="#AAAAAA" stroke-width="1.5"/><line x1="1080" y1="272" x2="855" y2="437" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="867" y="451" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="867" y="471" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="867" y="491" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="898" y="505" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="867" y="519" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="967.5" y="539" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+<g id="BookCard">
+<rect x="120" y="577" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="120" y="577" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="120" y1="577" x2="345" y2="742" stroke="#AAAAAA" stroke-width="1.5"/><line x1="345" y1="577" x2="120" y2="742" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="132" y="756" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="132" y="776" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="132" y="796" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="163" y="810" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="132" y="824" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="232.5" y="844" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+<g id="BookCard">
+<rect x="365" y="577" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="365" y="577" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="365" y1="577" x2="590" y2="742" stroke="#AAAAAA" stroke-width="1.5"/><line x1="590" y1="577" x2="365" y2="742" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="377" y="756" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="377" y="776" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="377" y="796" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="408" y="810" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="377" y="824" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="477.5" y="844" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+<g id="BookCard">
+<rect x="610" y="577" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="610" y="577" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="610" y1="577" x2="835" y2="742" stroke="#AAAAAA" stroke-width="1.5"/><line x1="835" y1="577" x2="610" y2="742" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="622" y="756" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="622" y="776" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="622" y="796" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="653" y="810" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="622" y="824" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="722.5" y="844" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+<g id="BookCard">
+<rect x="855" y="577" width="225" height="285" rx="6" fill="#FFFFFF" stroke="#777777" stroke-width="2"/>
+<g id="image"><rect x="855" y="577" width="225" height="165" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="855" y1="577" x2="1080" y2="742" stroke="#AAAAAA" stroke-width="1.5"/><line x1="1080" y1="577" x2="855" y2="742" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<rect x="867" y="756" width="157.5" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<rect x="867" y="776" width="101.25" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="867" y="796" width="62" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="898" y="810" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#333333" text-anchor="middle">Statut</text>
+<rect x="867" y="824" width="201" height="30" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="967.5" y="844" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">☆ Favori</text>
+</g>
+</g>
+<g id="Pagination">
+<rect x="410" y="900" width="118" height="36" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="469" y="923" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#333333" text-anchor="middle">← Précédent</text>
+<text x="600" y="923" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="middle">Page 1 / 2</text>
+<rect x="672" y="900" width="100" height="36" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="722" y="923" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#333333" text-anchor="middle">Suivant →</text>
+</g>
+<rect id="note" x="790" y="905" width="135" height="26" rx="4" fill="#FFF7C2" stroke="#C9A400" stroke-width="1.5"/>
+<text x="799" y="922" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#5C4B00" text-anchor="start">8 livres par page</text>
+<g id="AppFooter">
+<rect x="0" y="1004" width="1200" height="76" rx="0" fill="#CFCFCF" stroke="#555555" stroke-width="2"/>
+<text x="28" y="1034" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Biblio+</text>
+<rect x="28" y="1046" width="120" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<text x="208" y="1034" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Horaires</text>
+<rect x="208" y="1046" width="110" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<text x="388" y="1034" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Nous écrire</text>
+<rect x="388" y="1046" width="120" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+</g>
+</svg>

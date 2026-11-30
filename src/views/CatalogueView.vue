@@ -5,16 +5,21 @@ import BookList from '@/components/BookList.vue'
 import BookListSkeleton from '@/components/BookListSkeleton.vue'
 import BaseButton from '@/components/BaseButton.vue'
 import { useFavoritesStore } from '@/stores/favorites'
+import { useReservationsStore } from '@/stores/reservations'
+import { useFavoriteToggle } from '@/composables/useFavoriteToggle'
 import { useDebounce } from '@/composables/useDebounce'
 
 const { books, loading, error, load } = useBooks()
 const favorites = useFavoritesStore()
+const reservations = useReservationsStore()
+const toggleFavorite = useFavoriteToggle()
 onMounted(load)
 
 const rawQuery = ref('')
 const query = useDebounce(rawQuery, 300)
 const category = ref('')
 const sort = ref('title')
+const onlyAvailable = ref(false)
 const page = ref(1)
 const PER_PAGE = 8
 
@@ -28,6 +33,7 @@ function compare(a, b) {
 const filtered = computed(() =>
   books.value
     .filter((b) => !category.value || b.category === category.value)
+    .filter((b) => !onlyAvailable.value || b.available)
     .filter((b) =>
       (b.title + ' ' + b.author).toLowerCase().includes(query.value.trim().toLowerCase()),
     )
@@ -39,7 +45,7 @@ const visible = computed(() =>
 )
 const categories = computed(() => [...new Set(books.value.map((b) => b.category))])
 
-watch([query, category, sort], () => (page.value = 1)) // retour page 1
+watch([query, category, sort, onlyAvailable], () => (page.value = 1)) // retour page 1
 </script>
 
 <template>
@@ -65,24 +71,35 @@ watch([query, category, sort], () => (page.value = 1)) // retour page 1
           <option value="year">Année</option>
         </select>
       </div>
+      <label class="filters__check">
+        <input v-model="onlyAvailable" type="checkbox" />
+        Disponibles uniquement
+      </label>
     </div>
 
     <h2 class="sr-only">Résultats</h2>
-    <p v-if="!loading && !error" class="catalogue__count" role="status">
-      {{ filtered.length }} livre{{ filtered.length > 1 ? 's' : '' }}
+    <!-- Ligne toujours présente : sa hauteur est réservée dès le chargement -->
+    <p class="catalogue__count" role="status">
+      <template v-if="loading">Chargement du catalogue…</template>
+      <template v-else-if="!error">
+        {{ filtered.length }} livre{{ filtered.length > 1 ? 's' : '' }}
+      </template>
     </p>
 
-    <div v-if="loading">
-      <p class="sr-only" role="status">Chargement…</p>
-      <BookListSkeleton />
-    </div>
+    <BookListSkeleton v-if="loading" />
     <div v-else-if="error" role="alert" class="catalogue__message">
       <p>Impossible de charger le catalogue ({{ error }}).</p>
       <BaseButton type="button" @click="load">Réessayer</BaseButton>
     </div>
     <p v-else-if="!filtered.length" class="catalogue__message">Aucun résultat.</p>
     <template v-else>
-      <BookList :books="visible" :favorites="favorites.ids" @toggle-favorite="favorites.toggle" />
+      <BookList
+        :books="visible"
+        :favorites="favorites.ids"
+        :reserved="reservations.bookIds"
+        :priority-count="4"
+        @toggle-favorite="toggleFavorite"
+      />
       <nav v-if="pageCount > 1" class="pagination" aria-label="Pagination">
         <BaseButton variant="ghost" type="button" :disabled="page === 1" @click="page--">
           ← Précédent
@@ -111,7 +128,8 @@ watch([query, category, sort], () => (page.value = 1)) // retour page 1
   padding: var(--space-4);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
 }
 .filters__field {
   display: flex;
@@ -120,6 +138,21 @@ watch([query, category, sort], () => (page.value = 1)) // retour page 1
   flex: 1 1 12rem;
   font-size: var(--fs-200);
   font-weight: 600;
+}
+.filters__check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  align-self: flex-end;
+  min-height: 2.75rem;
+  font-size: var(--fs-200);
+  font-weight: 600;
+  cursor: pointer;
+}
+.filters__check input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--color-primary);
 }
 .filters__field--grow {
   flex: 3 1 16rem;
@@ -136,6 +169,7 @@ watch([query, category, sort], () => (page.value = 1)) // retour page 1
   font-weight: 400;
 }
 .catalogue__count {
+  min-height: 1.5em;
   margin: var(--space-4) 0;
   color: var(--color-text-muted);
 }

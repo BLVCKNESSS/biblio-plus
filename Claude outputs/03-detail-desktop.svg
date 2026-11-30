@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640"><title>Wireframe Détail d'un livre — desktop</title>
+<rect id="Frame" x="0" y="0" width="1200" height="640" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+<g id="AppHeader">
+<rect x="0" y="0" width="1200" height="60" rx="0" fill="#D9D9D9" stroke="#555555" stroke-width="2"/>
+<text x="28" y="38" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#333333" text-anchor="start">Biblio+</text>
+<text x="1090.0" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Services ▾</text>
+<text x="1012.6" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Contact</text>
+<text x="902.4000000000001" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Favoris (0)</text>
+<text x="808.6000000000001" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#333333" text-anchor="start">Catalogue</text>
+<rect x="808.6000000000001" y="43" width="73.8" height="2" rx="0" fill="#333333" stroke="none" stroke-width="0"/>
+<text x="731.2000000000002" y="37" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#333333" text-anchor="start">Accueil</text>
+</g>
+<g id="Fiche livre">
+<rect x="120" y="100" width="960" height="360" rx="8" fill="#FFFFFF" stroke="#888888" stroke-width="2"/>
+<g id="image"><rect x="144" y="124" width="220" height="312" fill="#EEEEEE" stroke="#888888" stroke-width="2"/>
+<line x1="144" y1="124" x2="364" y2="436" stroke="#AAAAAA" stroke-width="1.5"/><line x1="364" y1="124" x2="144" y2="436" stroke="#AAAAAA" stroke-width="1.5"/></g>
+<text x="392" y="175" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#333333" text-anchor="start">Titre du livre</text>
+<text x="392" y="210" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#555555" text-anchor="start">Auteur · Année · Catégorie</text>
+<rect x="392" y="226" width="90" height="26" rx="13" fill="#FFFFFF" stroke="#777777" stroke-width="1.5"/>
+<text x="437" y="244" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#333333" text-anchor="middle">Disponible</text>
+<rect x="392" y="270" width="560" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="392" y="290" width="420" height="12" rx="3" fill="#CCCCCC" stroke="none" stroke-width="0"/>
+<rect x="392" y="320" width="110" height="40" rx="4" fill="#555555" stroke="#444444" stroke-width="2"/>
+<text x="447" y="345" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Réserver</text>
+<rect x="516" y="320" width="200" height="40" rx="4" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="616" y="345" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#333333" text-anchor="middle">← Retour au catalogue</text>
+</g>
+<rect id="note" x="740" y="326" width="225" height="26" rx="4" fill="#FFF7C2" stroke="#C9A400" stroke-width="1.5"/>
+<text x="749" y="343" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#5C4B00" text-anchor="start">Ouvre la modale de réservation</text>
+<g id="AppFooter">
+<rect x="0" y="564" width="1200" height="76" rx="0" fill="#CFCFCF" stroke="#555555" stroke-width="2"/>
+<text x="28" y="594" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Biblio+</text>
+<rect x="28" y="606" width="120" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<text x="208" y="594" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Horaires</text>
+<rect x="208" y="606" width="110" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+<text x="388" y="594" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#333333" text-anchor="start">Nous écrire</text>
+<rect x="388" y="606" width="120" height="12" rx="3" fill="#BBBBBB" stroke="none" stroke-width="0"/>
+</g>
+</svg>
